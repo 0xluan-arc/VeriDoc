@@ -1,0 +1,1 @@
+"""VeriDoc Agent Foundation package."""

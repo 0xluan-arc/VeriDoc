@@ -1,0 +1,37 @@
+from app.agents.schemas.models import (
+    ActionProposal,
+    AgentTraceStep,
+    AuditEntry,
+    BoundingBox,
+    DocumentCategory,
+    DocumentRecord,
+    EvalRunReport,
+    ExtractedField,
+    MemoryRule,
+    RAGAnswer,
+    RAGCitation,
+    ReconciliationDiff,
+    ReconciliationReport,
+    VerificationIssue,
+)
+from app.agents.schemas.registry import FieldSpec, SCHEMA_REGISTRY, get_schema_for_category
+
+__all__ = [
+    "ActionProposal",
+    "AgentTraceStep",
+    "AuditEntry",
+    "BoundingBox",
+    "DocumentCategory",
+    "DocumentRecord",
+    "EvalRunReport",
+    "ExtractedField",
+    "FieldSpec",
+    "MemoryRule",
+    "RAGAnswer",
+    "RAGCitation",
+    "ReconciliationDiff",
+    "ReconciliationReport",
+    "SCHEMA_REGISTRY",
+    "VerificationIssue",
+    "get_schema_for_category",
+]
